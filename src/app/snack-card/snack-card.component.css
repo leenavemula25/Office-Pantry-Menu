@@ -1,0 +1,123 @@
+.snack-card {
+  background: #ffffff;
+  border: 3px solid #dbdafe;
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 8px 22px rgba(13,110,253,0.08);
+  transition: 0.25s ease;
+  margin-bottom: 22px;
+  
+}
+
+.snack-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(13,110,253,0.18);
+}
+
+.snack-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+.snack-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.snack-title {
+  font-size: 19px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.category-badge {
+  background: #eaf2ff;
+  color: #0d6efd;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.meta-row {
+  margin-top: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+.meta-pill {
+  background: #f1f5f9;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  color:#475569;
+}
+
+.status-row { margin-top: 8px; }
+
+.status {
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.available { background: #ecfdf3; color: #16a34a; }
+.not-available { background: #fef2f2; color: #dc2626; }
+
+.rating-row {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color:gold;
+}
+
+.rating-value { font-weight: 700; color: #475569; }
+
+.variants { margin-top: 10px; }
+
+.variant-list {
+  margin-top: 8px;
+  list-style: none;
+  padding: 10px;
+  border-radius: 10px;
+  background: white;
+  border: 1px solid #dbeafe;
+}
+
+.variant-list li {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 8px;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px dashed #e5e7eb;
+}
+.variant-list li:last-child { border-bottom: none; }
+
+.variant-price {
+  font-weight: 700;
+  color: #0d6efd;
+  font-size: 13px;
+}
+
+.card-buttons {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+}
+
+.fade-in {
+  animation: fadeIn .35s ease;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,36 @@
+<div class="snack-card fade-in">
+
+  <img [src]="snack.imageUrl" class="snack-image" alt="{{snack.name}}" />
+
+  <div class="snack-head">
+    <h4 class="snack-title">{{ snack.name }}</h4>
+    <span class="category-badge">{{ snack.category }}</span>
+  </div>
+
+  <div class="meta-row">
+    <span class="meta-pill" *ngIf="snack.price">Price:{{ snack.price | currency:'INR':'symbol' }}</span>
+  </div>
+
+  <div class="status-row">
+    <span *ngIf="snack.available" class="status available">Available</span>
+    <span *ngIf="!snack.available" class="status not-available">Out of stock</span>
+  </div>
+
+  <div class="rating-row">
+    <rating [(ngModel)]="snack.rating" [max]="5"></rating>
+    <span class="rating-value">{{ snack.rating }}/5</span>
+  </div>
+
+  <div *ngIf="snack.variants?.length" class="variants">
+    <button class="btn btn-outline-primary btn-sm w-100" (click)="showOptions = !showOptions"> View Options</button>
+
+    <ul *ngIf="showOptions" class="variant-list fade-in">
+      <li *ngFor="let v of variantList()">
+        <span>{{ v.name }}</span>
+        <span class="variant-price"> Price:{{ v.price | currency:'INR':'symbol'}}</span>
+        <button class="btn btn-primary btn-xs" (click)="order(snack, v)"> Order </button>
+      </li>
+    </ul>
+  </div>
+    <button class="btn btn-primary btn-sm" [disabled]="!snack.available" (click)="order(snack)">Order</button>
+</div>

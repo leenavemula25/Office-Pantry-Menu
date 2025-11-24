@@ -1,1 +1,28 @@
-/* You can add global styles to this file, and also import other style files */
+/* You can add global styles to this file, and also import other style files*/
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #07c9cf 0%, #09c7e0 30%, #eaf2ff 100%);
+  color: #0f172a;
+}
+
+.rating .bs-rating-star{
+    color:#f0ad4e !important;
+}
+.modal {
+  display: block !important;
+  opacity: 1 !important;
+  z-index: 1050 !important;
+}
+
+.modal-backdrop {
+  position: fixed !important;
+  z-index: 1040 !important;
+  opacity: 0.5 !important;
+}
+
+.modal-dialog{
+    margin-top: 15vh !important;
+}
+
